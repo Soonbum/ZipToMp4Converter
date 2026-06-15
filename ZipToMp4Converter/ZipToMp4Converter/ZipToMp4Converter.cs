@@ -105,7 +105,7 @@ namespace ZipToMp4Converter
 
                 FFMpegArguments
                     .FromFileInput(inputPattern, verifyExists: false, options => options
-                        .WithFramerate(24)) // 요구사항: 24 FPS
+                        .WithFramerate(12)) // 요구사항: 12 FPS
                     .OutputToFile(outputMp4Path, overwrite: true, options => options
                         .WithVideoCodec(VideoCodec.LibX264)
                         .WithConstantRateFactor(21)
